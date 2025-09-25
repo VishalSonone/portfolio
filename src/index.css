@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* === Global Theme Customization === */
+@theme {
+  --color-primary: #2563eb;   /* Tailwind blue-600 */
+  --color-primary-dark: #1e40af; /* Tailwind blue-800 */
+  --color-secondary: #6b7280; /* Tailwind gray-500 */
+  --color-bg: #f9fafb;        /* Tailwind gray-50 */
+  --color-text: #111827;      /* Tailwind gray-900 */
+}
+
+/* Global Styles */
+html, body, #root {
+  height: 100%;
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+scroll-behavior: smooth;
+  scroll-padding-top: 4rem;
+}
+
+/* Hide scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+body {
+  -ms-overflow-style: none;  
+  scrollbar-width: none;     
+}
